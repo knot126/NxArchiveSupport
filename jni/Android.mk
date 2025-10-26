@@ -5,7 +5,7 @@ include $(CLEAR_VARS)
 LOCAL_ARM_MODE  := arm
 LOCAL_MODULE    := NXArchive
 LOCAL_SRC_FILES := nxarchive.c
-LOCAL_LDLIBS    := -ldl -llog -landroid
+LOCAL_LDLIBS    := -llog -landroid
 
 include $(BUILD_SHARED_LIBRARY)
 
